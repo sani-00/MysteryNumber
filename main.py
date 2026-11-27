@@ -54,7 +54,7 @@ def play_game(score_board: ScoreBoard) -> None:
         result = game.check_guess(guess)
         if result == "CORRECT":
             player.score = difficulty.base_score + (remaining - 1) * 5
-            print("\n*** YOU FOUND THE MYSTERY NUMBER! ***")
+            print("\n*** YO2U FOUND THE MYSTERY NUMBER! ***")
             print(f"Your score: {player.score}")
             won = True
             break
